@@ -1,0 +1,9 @@
+# Doxyfile configuration for Doxygen
+PROJECT_NAME           = "Ejemplo Python Flask"
+OUTPUT_DIRECTORY       = "docs"
+RECURSIVE              = YES
+GENERATE_LATEX         = NO
+INPUT                  = .
+FILE_PATTERNS          = *.py
+EXCLUDE                = docs
+EXTRACT_ALL            = YES
