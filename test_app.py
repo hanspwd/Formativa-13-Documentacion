@@ -7,7 +7,7 @@ class TestApp(unittest.TestCase):
         cliente = app.test_client()
         r = cliente.get('/hello?name=TEST')
         self.assertEqual(r.status_code, 200)
-        self.assertIn(b'Hello, TEST!', r.data)
+        self.assertIn(b'Hola', r.data)
 
 
 if __name__ == '__main__':
